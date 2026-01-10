@@ -82,36 +82,36 @@
     }
     
     .hand {
-  lo display: flex;
-  gap: 0;
-}
+      lo display: flex;
+      gap: 0;
+      }
+      
+      .hand .card {
+        margin-right: -18px;  /* Creates the overlap */
+        z-index: auto;
+      }
 
-.hand .card {
-  margin-right: -18px;  /* Creates the overlap */
-  z-index: auto;
-}
+      .hand .card:hover {
+        z-index: 100;  /* Show full card on hover */
+      }
 
-.hand .card:hover {
-  z-index: 100;  /* Show full card on hover */
-}
-
-.left .hand {
-  flex-direction: column;
-}
-
-.left .hand .card {
-  margin-right: 0;
-  margin-bottom: -24px;  /* Vertical overlap for left side */
-}
-
-.right .hand {
-  flex-direction: column;
-}
-
-.right .hand .card {
-  margin-right: 0;
-  margin-bottom: -24px;  /* Vertical overlap for right side */
-}
+      .left .hand {
+        flex-direction: column;
+      }
+      
+      .left .hand .card {
+        margin-right: 0;
+        margin-bottom: -24px;  /* Vertical overlap for left side */
+      }
+      
+      .right .hand {
+        flex-direction: column;
+      }
+      
+      .right .hand .card {
+        margin-right: 0;
+        margin-bottom: -24px;  /* Vertical overlap for right side */
+      }
     
     .card {
       width: clamp(35px, 7vw, 60px);
